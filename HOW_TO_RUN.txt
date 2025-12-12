@@ -1,0 +1,66 @@
+================================================================================
+                   HOSPITAL MANAGEMENT SYSTEM
+                   How to Run - SUPER SIMPLE
+================================================================================
+
+🚀 QUICKEST WAY (1 Step):
+-------------------------
+Double-click this file:  run-all.bat
+
+
+📝 OR USE COMMAND LINE (2 Steps):
+----------------------------------
+1. Open PowerShell or Command Prompt in this folder
+2. Run:  java -jar target\hospital-management-full.jar
+
+
+✅ WHAT WILL HAPPEN:
+--------------------
+1. Console window opens (shows server starting)
+2. After 3 seconds: Login window appears
+3. Enter credentials and login
+4. Use the application!
+
+
+🔐 LOGIN CREDENTIALS:
+---------------------
+Username: admin
+Password: password123
+
+OR
+
+Username: dr.smith
+Password: password123
+
+
+⚠️ IMPORTANT - DO NOT RUN:
+---------------------------
+❌ mvn spring-boot:run     <- WRONG! This is not Spring Boot!
+❌ npm start               <- WRONG! This is not Node.js!
+
+✅ java -jar target\hospital-management-full.jar   <- CORRECT!
+✅ run-all.bat                                      <- CORRECT!
+
+
+🐛 TROUBLESHOOTING:
+-------------------
+Problem: File not found
+Fix: Run this first:  mvn clean package
+
+Problem: Port 8080 in use
+Fix: Close other programs using port 8080
+
+Problem: Java not found
+Fix: Install Java 17 from https://adoptium.net/
+
+
+📖 MORE INFO:
+-------------
+Read: START_HERE.md (beginner guide)
+Read: README.md (full documentation)
+
+
+================================================================================
+                        READY? JUST RUN:
+                         run-all.bat
+================================================================================

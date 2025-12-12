@@ -1,0 +1,125 @@
+============================================
+HOSPITAL MANAGEMENT SYSTEM
+Beginner Java Project
+============================================
+
+QUICK START:
+1. Double-click START.bat
+2. Login with:
+   Username: admin
+   Password: admin123
+
+That's it!
+
+============================================
+WHAT THIS PROJECT HAS:
+============================================
+
+✓ Login window
+✓ Patient management screen
+✓ Add new patients
+✓ View patient list
+✓ Simple web page at http://localhost:8080/patients
+
+============================================
+SIMPLE CODE STRUCTURE:
+============================================
+
+src/main/java/com/example/hospital/
+├── MainLauncher.java      - Main program (starts everything)
+├── SimpleServlet.java     - Web page for viewing patients
+└── ui/
+    └── HospitalApp.java   - Desktop window interface
+
+That's all! Only 3 Java files!
+
+============================================
+DATABASE:
+============================================
+
+File: hospital.db (SQLite)
+
+Tables:
+- users (login info)
+- patients (patient records)
+- appointments (doctor appointments)
+
+All SQL code is in:
+- sql/schema.sql (creates tables)
+- sql/seed.sql (sample data)
+
+============================================
+WHAT THE CODE DOES:
+============================================
+
+1. MainLauncher.java
+   - Creates database
+   - Starts web server
+   - Opens JavaFX window
+
+2. HospitalApp.java
+   - Shows login screen
+   - Shows main screen
+   - Connects directly to database using JDBC
+   - No fancy patterns, just simple SQL queries!
+
+3. SimpleServlet.java
+   - Creates HTML page with patient table
+   - Uses basic JDBC to get data
+
+============================================
+LEARNING GOALS:
+============================================
+
+This project teaches:
+✓ Java basics
+✓ JDBC (database connection)
+✓ JavaFX (desktop GUI)
+✓ Servlets (web pages)
+✓ Maven (build tool)
+✓ SQLite (simple database)
+
+No complex frameworks!
+No design patterns!
+Just simple, working code!
+
+============================================
+IF YOU GET ERRORS:
+============================================
+
+Error: "JAR not found"
+→ Run: mvn clean package
+
+Error: "Port already in use"
+→ Close other programs using port 8080
+
+Error: "Database error"
+→ Delete hospital.db and run again
+
+Error: "Java not found"
+→ Install Java 17 or newer
+
+============================================
+TO VIEW WEB PAGE:
+============================================
+
+1. Run the application
+2. Open browser
+3. Go to: http://localhost:8080/patients
+4. You'll see patient list in a table
+
+============================================
+PROJECT IS BEGINNER-FRIENDLY BECAUSE:
+============================================
+
+✓ Only 3 main Java files
+✓ Direct SQL queries (no DAO/Repository patterns)
+✓ Simple JavaFX layouts (no FXML)
+✓ Basic servlet (no REST/JSON complexity)
+✓ Everything in one package
+✓ Clear comments
+✓ Easy to understand flow
+
+This is perfect for learning!
+
+============================================

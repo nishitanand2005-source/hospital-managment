@@ -1,0 +1,156 @@
+================================================================
+🏥 HOSPITAL MANAGEMENT SYSTEM
+CREATOR & LOGIN INFORMATION
+================================================================
+
+👨‍💻 DEVELOPED BY:
+================================================================
+
+1. NISHIT
+   📧 Email: 0241cs222@niet.co.in
+   🔐 Username: nishit
+   🔑 Password: nishit9211
+
+2. PAYAL
+   📧 Email: 0241cs020@niet.co.in
+   🔐 Username: payal
+   🔑 Password: payal420
+
+3. RIYA
+   📧 Email: 0241cs205@niet.co.in
+   🔐 Username: riya
+   🔑 Password: riya410
+
+================================================================
+🔐 ALL USER ACCOUNTS:
+================================================================
+
+CREATOR ACCOUNTS (ADMIN):
+--------------------------
+Username: nishit
+Password: nishit9211
+Role: ADMIN
+Name: NISHIT
+
+Username: payal
+Password: payal420
+Role: ADMIN
+Name: PAYAL
+
+Username: riya
+Password: riya410
+Role: ADMIN
+Name: RIYA
+
+DEFAULT ACCOUNTS:
+-----------------
+Username: admin
+Password: admin123
+Role: ADMIN
+Name: Administrator
+
+Username: doctor1
+Password: admin123
+Role: DOCTOR
+Name: Dr. Sarah Brown
+
+Username: receptionist
+Password: admin123
+Role: RECEPTIONIST
+Name: Jane Wilson
+
+================================================================
+🎨 WHERE CREATOR INFO APPEARS IN UI:
+================================================================
+
+1. LOGIN SCREEN:
+   - Bottom of login card
+   - Shows: "👨‍💻 Developed By"
+   - "NISHIT | PAYAL | RIYA"
+   - "📧 Contact: 0241cs222@niet.co.in"
+
+2. MAIN DASHBOARD:
+   - Footer at bottom of page
+   - Shows: "👨‍💻 Developed by: NISHIT | PAYAL | RIYA"
+   - "📧 0241cs222@niet.co.in | 0241cs020@niet.co.in | 0241cs205@niet.co.in"
+
+================================================================
+🔒 PASSWORD SECURITY:
+================================================================
+
+All passwords are stored using BCrypt hashing:
+- Industry-standard password hashing algorithm
+- Passwords are never stored in plain text
+- Each password has a unique salt
+- Cost factor: 10 (secure and performant)
+
+================================================================
+🚀 HOW TO LOGIN:
+================================================================
+
+1. Run the application:
+   - Double-click START.bat
+   OR
+   - Run: java -Xmx1024m -jar target\hospital-management-full.jar
+
+2. Login Screen will appear with creator info at bottom
+
+3. Use any of the above credentials to login
+
+4. Main dashboard will show with creator info in footer
+
+================================================================
+📝 FEATURES:
+================================================================
+
+✓ Secure BCrypt authentication
+✓ Beautiful modern UI
+✓ Creator credits on login and dashboard
+✓ 6 user accounts (3 creators + 3 defaults)
+✓ All creators have ADMIN access
+✓ Contact emails displayed
+
+================================================================
+🎓 PROJECT DETAILS:
+================================================================
+
+Institution: NIET (Noida Institute of Engineering & Technology)
+Course: Computer Science & Engineering
+Project: Hospital Management System
+Level: Beginner to Intermediate
+
+Technologies:
+- Java 17
+- JavaFX 21
+- Jetty Embedded Server
+- SQLite Database
+- BCrypt Password Hashing
+- Maven Build System
+
+================================================================
+📧 CONTACT INFORMATION:
+================================================================
+
+For any queries or support:
+
+NISHIT:  0241cs222@niet.co.in
+PAYAL:   0241cs020@niet.co.in
+RIYA:    0241cs205@niet.co.in
+
+================================================================
+✨ QUICK TEST:
+================================================================
+
+1. Run: START.bat
+
+2. Login with:
+   Username: nishit
+   Password: nishit9211
+
+3. Check footer:
+   - See "Developed by: NISHIT | PAYAL | RIYA"
+   - See all three email addresses
+
+4. Works perfectly! 🎉
+
+================================================================

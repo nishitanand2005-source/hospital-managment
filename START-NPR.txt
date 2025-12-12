@@ -1,0 +1,172 @@
+
+   ███╗   ██╗██████╗ ██████╗ 
+   ████╗  ██║██╔══██╗██╔══██╗
+   ██╔██╗ ██║██████╔╝██████╔╝
+   ██║╚██╗██║██╔═══╝ ██╔══██╗
+   ██║ ╚████║██║     ██║  ██║
+   ╚═╝  ╚═══╝╚═╝     ╚═╝  ╚═╝
+
+   Hospital Management System
+   Version 2.5 - Professional Edition
+   
+   Developed by: NISHIT | PAYAL | RIYA
+
+============================================================
+
+🚀 QUICK START (3 Steps)
+============================================================
+
+Step 1: Double-click NPR.bat
+
+Step 2: Login
+   Username: admin
+   Password: admin123
+
+Step 3: Explore 130+ features!
+
+============================================================
+
+📋 WHAT IS NPR?
+============================================================
+
+NPR = NISHIT, PAYAL, RIYA (Development Team)
+
+============================================================
+
+✨ FEATURES (130+)
+============================================================
+
+Core Modules:
+✅ Patient Management (15 features)
+✅ Doctor Management (10 features)
+✅ Appointment Scheduling (10 features)
+✅ Billing & Invoicing (10 features)
+✅ Medical Records (9 features)
+✅ Prescription Management (7 features) - NEW!
+✅ Lab Test System (7 features) - NEW!
+✅ Video Consultations (8 features)
+✅ Emergency Contacts (5 features) - NEW!
+✅ Doctor Schedules (6 features) - NEW!
+✅ Notifications (6 features)
+✅ Inventory System (7 features)
+✅ Reports & Analytics (8 features)
+
+UI Features:
+✅ Real-time Dashboard
+✅ Modern Gradient Design
+✅ Interactive Stat Cards
+✅ Hover Animations
+✅ Professional Sidebar
+
+============================================================
+
+🎯 LAUNCHERS
+============================================================
+
+NPR.bat                  - Main launcher (Batch)
+NPR.ps1                  - PowerShell version
+CreateNPRShortcut.bat    - Create desktop shortcut
+
+============================================================
+
+💻 TECHNOLOGY
+============================================================
+
+- Java 21
+- JavaFX 21
+- SQLite 3.43.0.0
+- BCrypt Encryption
+- Jitsi Meet Integration
+
+============================================================
+
+📖 DOCUMENTATION
+============================================================
+
+Main Guides:
+- NPR-README.md              Quick reference
+- FEATURE_COMPLETE_GUIDE.md  All 130+ features
+- PROJECT_STRUCTURE.md       File organization
+- NPR-SUMMARY.md             Complete summary
+
+Design:
+- VISUAL_GUIDE.md            Design system
+- SCREENSHOT_GUIDE.md        Visual reference
+- UI_ENHANCEMENTS.md         UI details
+
+============================================================
+
+🎨 COLOR THEME
+============================================================
+
+Primary:   Purple & Blue Gradients
+Success:   Green (#10b981)
+Warning:   Orange (#f59e0b)
+Danger:    Red (#ef4444)
+
+============================================================
+
+📊 DATABASE
+============================================================
+
+Tables: 15+
+Features:
+- Patients, Doctors, Appointments
+- Billing, Medical Records
+- Prescriptions (NEW!)
+- Lab Tests (NEW!)
+- Doctor Schedules (NEW!)
+- Emergency Contacts (NEW!)
+- Notifications, Inventory
+
+============================================================
+
+🏆 HIGHLIGHTS
+============================================================
+
+✅ 130+ Features
+✅ Modern Professional UI
+✅ Secure BCrypt Authentication
+✅ Real-time Statistics Dashboard
+✅ Digital Prescription System
+✅ Complete Lab Test Management
+✅ Doctor Schedule Management
+✅ Emergency Contact System
+✅ Video Consultations (Jitsi)
+✅ Comprehensive Reports
+
+============================================================
+
+📱 DESKTOP SHORTCUT
+============================================================
+
+Run: CreateNPRShortcut.bat
+
+This creates "NPR Hospital" shortcut on your desktop
+
+============================================================
+
+👨‍💻 DEVELOPMENT TEAM
+============================================================
+
+Developers: NISHIT | PAYAL | RIYA
+Version:    2.5 - Professional Edition
+Date:       December 2025
+License:    Educational Project
+
+============================================================
+
+🎉 START NOW!
+============================================================
+
+   Just double-click: NPR.bat
+
+============================================================
+
+Made with ❤️ by NPR Team
+
+The Most Comprehensive Hospital Management System
+
+🏥✨ NPR - Transforming Healthcare Management 🏥✨
+
+============================================================

@@ -1,0 +1,205 @@
+================================================================================
+🚨 EMERGENCY FIX - READ THIS FIRST! 🚨
+================================================================================
+
+PROBLEM: "Not enough memory resources" or "JAR not found"
+================================================================================
+
+SOLUTION 1 - USE THE RIGHT LAUNCHER:
+------------------------------------
+Double-click THIS file in the hospital-management folder:
+   
+   ✅ START.bat
+
+(NOT run-all.bat from a different folder!)
+
+
+SOLUTION 2 - RUN FROM CORRECT FOLDER:
+--------------------------------------
+1. Open Command Prompt or PowerShell
+2. Navigate to project folder:
+   cd C:\Users\Administrator\hospital-management
+3. Run:
+   java -Xmx1024m -jar target\hospital-management-full.jar
+
+
+SOLUTION 3 - IF MEMORY ERROR PERSISTS:
+---------------------------------------
+Close other programs and run:
+   java -Xmx512m -jar target\hospital-management-full.jar
+
+Or even lower:
+   java -Xmx256m -jar target\hospital-management-full.jar
+
+
+SOLUTION 4 - IF JAR NOT FOUND:
+-------------------------------
+Build it first:
+   mvn clean package
+
+Then run START.bat
+
+
+================================================================================
+WHY DID THIS HAPPEN?
+================================================================================
+
+Error: "JAR not found"
+Cause: You ran the batch file from the wrong directory
+       (you were in C:\Users\Administrator\AppData\Local\Programs\Warp)
+Fix:   The batch file looks for "target\hospital-management-full.jar"
+       which only exists in the project folder!
+       
+       ✅ Now START.bat automatically changes to the correct directory
+
+Error: "Not enough memory"
+Cause: JavaFX + Jetty need more RAM than default Java allocation
+Fix:   ✅ START.bat now allocates 1GB with -Xmx1024m flag
+
+
+================================================================================
+EASIEST WAY TO RUN (3 OPTIONS):
+================================================================================
+
+Option 1 - NEW! Simple launcher:
+---------------------------------
+   Double-click: START.bat
+   (in C:\Users\Administrator\hospital-management folder)
+
+
+Option 2 - Updated run-all.bat:
+--------------------------------
+   Double-click: run-all.bat
+   (now automatically goes to correct folder)
+
+
+Option 3 - Command line:
+-------------------------
+   Open PowerShell in project folder:
+   cd C:\Users\Administrator\hospital-management
+   java -Xmx1024m -jar target\hospital-management-full.jar
+
+
+================================================================================
+VERIFICATION:
+================================================================================
+
+Before running, verify:
+
+1. You're in the right folder:
+   dir target\hospital-management-full.jar
+   
+   Should show: hospital-management-full.jar
+
+2. Java is available:
+   java -version
+   
+   Should show: Java version 21 (or 17+)
+
+3. Enough RAM available:
+   Close Chrome, Edge, or other memory-heavy apps
+
+
+================================================================================
+WHAT EACH FILE DOES:
+================================================================================
+
+✅ START.bat           <- SIMPLEST! Just double-click this
+   run-all.bat         <- Detailed with checks (now fixed)
+   build-and-run.bat   <- Builds first, then runs
+   
+All three now:
+- Automatically change to correct directory
+- Allocate enough memory (1GB)
+- Show helpful error messages
+
+
+================================================================================
+TECHNICAL DETAILS:
+================================================================================
+
+What changed in the fixed scripts:
+1. Added: cd /d "%~dp0"
+   (Changes to script's directory automatically)
+
+2. Added: -Xmx1024m flag
+   (Allocates 1GB heap memory for Java)
+
+3. Added: Better error messages showing current directory
+
+
+Java Memory Flags Explained:
+- -Xmx1024m = Maximum heap size 1GB (recommended)
+- -Xmx512m  = Maximum heap size 512MB (minimum for this app)
+- -Xmx256m  = May work but might crash under load
+
+
+================================================================================
+STILL NOT WORKING?
+================================================================================
+
+1. Check your RAM:
+   Task Manager > Performance > Memory
+   (Need at least 2GB free RAM)
+
+2. Rebuild the project:
+   mvn clean package
+
+3. Delete and recreate JAR:
+   del target\hospital-management-full.jar
+   mvn package
+
+4. Try minimal memory:
+   java -Xmx256m -jar target\hospital-management-full.jar
+
+5. Check Java version:
+   java -version
+   (Must be Java 17 or higher)
+
+
+================================================================================
+SUCCESS! HOW TO KNOW IT'S WORKING:
+================================================================================
+
+When you run START.bat, you should see:
+
+1. Console window opens
+2. Messages:
+   "Hospital Management System"
+   "Database initialized..."
+   "Server running at http://localhost:8080"
+3. After 3 seconds: JavaFX login window pops up
+4. Enter: admin / password123
+5. Dashboard appears
+
+
+If you see all that = SUCCESS! ✅
+
+
+================================================================================
+QUICK REFERENCE:
+================================================================================
+
+✅ CORRECT: Double-click START.bat in project folder
+✅ CORRECT: cd C:\Users\Administrator\hospital-management
+            java -Xmx1024m -jar target\hospital-management-full.jar
+
+❌ WRONG: Running batch file from different folder
+❌ WRONG: java -jar ... (without -Xmx flag, may crash)
+❌ WRONG: mvn spring-boot:run (NOT Spring Boot!)
+
+
+================================================================================
+NOW TRY THIS:
+================================================================================
+
+1. Close this file
+2. In the same folder, double-click: START.bat
+3. Wait 5 seconds
+4. Login window should appear
+5. Enter: admin / password123
+
+THAT'S IT! 🎉
+
+
+================================================================================

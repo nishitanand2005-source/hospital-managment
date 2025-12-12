@@ -1,0 +1,16 @@
+src\main\java\com\example\hospital\ui\VideoCallWindow.java:169: error: class, interface, enum, or record expected
+        }
+        ^
+src\main\java\com\example\hospital\ui\VideoCallWindow.java:175: error: class, interface, enum, or record expected
+}
+^
+src\main\java\com\example\hospital\ui\VideoCallWindow.java:219: error: class, interface, enum, or record expected
+    }
+    ^
+src\main\java\com\example\hospital\ui\VideoCallWindow.java:234: error: class, interface, enum, or record expected
+}
+^
+src\main\java\com\example\hospital\ui\VideoCallWindow.java:1: error: compact source file should not have package declaration
+package com.example.hospital.ui;
+^
+5 errors
